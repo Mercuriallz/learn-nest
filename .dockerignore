@@ -1,0 +1,13 @@
+cat > .dockerignore << 'EOF'
+node_modules
+npm-debug.log
+dist
+.env
+.env.local
+.git
+.gitignore
+README.md
+.vscode
+.idea
+*.md
+EOF
